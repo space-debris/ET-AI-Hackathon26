@@ -1,7 +1,5 @@
 # 🧠 FinSage AI — Personal Financial X-Ray
 
-> **ET AI Hackathon 2026** (Avataar.ai × Economic Times) — Track 9: AI Money Mentor
-
 ![FinSage AI Banner](https://img.shields.io/badge/ET_AI_Hackathon_2026-Track_9-blue?style=for-the-badge&logo=google) ![Gemini Model](https://img.shields.io/badge/Model-Gemini_3.1_Pro_Preview-orange?style=for-the-badge) ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python)
 
 ---
@@ -129,20 +127,9 @@ npm install
 npm run dev
 # Dashboard at http://localhost:5173
 ```
-
 ---
 
-## 7. The Team
-
-| Member | Focus | Area / Branch |
-| :--- | :--- | :--- |
-| ****Mayur** | Orchestration, Advisory & Compliance, Architecture | orchestration |
-| ****Abhishek** | PDF Parsing, XIRR Engine, AMFI integrations | analytics |
-| ****Ayush** | React SPA, FIRE Modeler Flow | frontend |
-
----
-
-## 8. Impact & Future Scalability
+## 7. Impact & Future Scalability
 
 | Metric | Traditional Model | FinSage AI |
 |---|---|---|
